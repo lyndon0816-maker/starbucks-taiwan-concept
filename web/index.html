@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星巴克 Starbucks Taiwan | 第三生活空間</title>
+    <meta name="description" content="台灣星巴克官方概念網站。探索我們的品牌願景、傳承故事、經典咖啡與茶瓦納飲品、門市客製化體驗、在地特色門市地圖，以及星禮程專屬會員回饋。將每一粒咖啡豆的風味發揮盡致。">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="main-header">
+        <div class="nav-container">
+            <a href="#" class="logo-link" id="nav-brand-logo">
+                <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="4"/>
+                    <path d="M50 12c-20.988 0-38 17.012-38 38s17.012 38 38 38 38-17.012 38-38-17.012-38-38-38zm0 6c17.673 0 32 14.327 32 32s-14.327 32-32 32-32-14.327-32-32 14.327-32 32-32z"/>
+                    <!-- Stylized Siren Crown & Face Shape -->
+                    <path d="M50 26l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="currentColor"/>
+                    <path d="M42 45c2 0 4 2 4 4s-2 4-4 4-4-2-4-4 2-4 4-4zm16 0c2 0 4 2 4 4s-2 4-4 4-4-2-4-4 2-4 4-4z" fill="currentColor"/>
+                    <path d="M46 56s2 2 4 2 4-2 4-2" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+                    <!-- Fish Tails -->
+                    <path d="M22 66c3-5 8-7 13-5s6 7 3 12-8 7-13 5-6-7-3-12zm56 0c3-5 8-7 13-5s6 7 3 12-8 7-13 5-6-7-3-12z" fill="currentColor" opacity="0.7"/>
+                </svg>
+                <div class="logo-text">
+                    STARBUCKS
+                    <span class="logo-sub">TAIWAN</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item active" data-view="home-view"><a href="#home">首頁</a></li>
+                <li class="nav-item" data-view="about-view"><a href="#about">品牌故事</a></li>
+                <li class="nav-item" data-view="menu-view"><a href="#menu">產品與客製化</a></li>
+                <li class="nav-item" data-view="taiwan-view"><a href="#taiwan">台灣星巴克</a></li>
+                <li class="nav-item" data-view="digital-view"><a href="#rewards">星禮程與數位生態</a></li>
+            </ul>
+
+            <!-- Hamburger for Mobile -->
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+
+        <!-- ==========================================
+             PAGE 1: HOME VIEW (首頁)
+             ========================================== -->
+        <section id="home-view" class="view-section active">
+            <!-- Hero Banner -->
+            <div class="hero-banner">
+                <div class="hero-pattern"></div>
+                <div class="hero-content">
+                    <div class="hero-text-side">
+                        <span class="section-tag" style="color: var(--sb-gold);">BRAND VISION</span>
+                        <h1 class="hero-title">將每一粒咖啡豆的<br>風味<span>發揮盡致</span></h1>
+                        <p class="hero-subtitle">我們不僅僅是提供咖啡，更是創造人與人連結的「第三生活空間」。在這裡，放慢你的腳步，體驗極致的手工藝風味。</p>
+                        <div style="display: flex; gap: 15px;">
+                            <button class="btn btn-primary" id="btn-explore-menu" data-target="menu-view">探索經典飲品</button>
+                            <button class="btn btn-secondary" id="btn-find-stores" data-target="taiwan-view">尋找特色門市</button>
+                        </div>
+                    </div>
+                    <div class="hero-image-side">
+                        <!-- Custom Modern SVG Splash Illustration -->
+                        <svg viewBox="0 0 500 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#cba258" stop-opacity="0.4"/>
+                                    <stop offset="100%" stop-color="#cba258" stop-opacity="0"/>
+                                </radialGradient>
+                            </defs>
+                            <circle cx="250" cy="250" r="200" fill="url(#gold-glow)"/>
+                            <!-- Stylized Coffee Cup and Beans -->
+                            <path d="M150 180h200v160c0 40-30 70-70 70h-60c-40 0-70-30-70-70V180z" fill="#006241"/>
+                            <path d="M350 210h30c15 0 25 10 25 25v30c0 15-10 25-25 25h-30V210z" fill="none" stroke="#006241" stroke-width="12"/>
+                            <!-- Coffee liquid steam swirls -->
+                            <path d="M200 130c5-15-5-30 5-45s15-5 10 15m50 15c5-15-5-30 5-45s15-5 10 15" stroke="#cba258" stroke-width="6" fill="none" stroke-linecap="round"/>
+                            <ellipse cx="250" cy="180" rx="100" ry="15" fill="#1e3932"/>
+                            <ellipse cx="250" cy="180" rx="90" ry="10" fill="#4e3629"/>
+                            <!-- Star logo on cup -->
+                            <path d="M250 255l8 16 18 2.5-13 12.5 3 18-16-9.5-16 9.5 3-18-13-12.5 18-2.5z" fill="#cba258"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Third Space Introduction -->
+            <div class="section-wrapper">
+                <div class="third-space-container">
+                    <div class="third-space-text">
+                        <span class="section-tag">THE THIRD PLACE</span>
+                        <h3>您的「第三生活空間」</h3>
+                        <p>星巴克被定位為介於「家」與「工作場所」之間的舒適地帶。我們深知現代人對生活品質的追求，因此精心營造一個讓人感到放鬆、充電與啟發靈感的優雅氛圍。</p>
+                        <div class="third-space-highlights">
+                            <div class="highlight-box">
+                                <h4>
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.007c-.111-.228-.318-.493-.654-.753C11.532 11.2 10.05 11 8 11c-2.05 0-3.532.2-4.346.64-.336.26-.543.525-.654.753h8.692z"/></svg>
+                                    舒適木質軟沙發
+                                </h4>
+                                <p>寬敞溫暖的空間配備木製硬椅與人體工學軟沙發，滿足工作與小憩需求。</p>
+                            </div>
+                            <div class="highlight-box">
+                                <h4>
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path d="M15.384 6.115a.485.485 0 0 0-.047-.736A12.444 12.444 0 0 0 8 3 12.44 12.44 0 0 0 .663 5.379a.485.485 0 0 0-.048.736.518.518 0 0 0 .668.05A11.448 11.448 0 0 1 8 4c2.507 0 4.827.802 6.716 2.164.205.148.49.13.668-.049zM13.229 8.271a.482.482 0 0 0-.063-.745A9.455 9.455 0 0 0 8 6c-1.905 0-3.68.56-5.166 1.526a.48.48 0 0 0-.063.745.525.525 0 0 0 .652.065A8.46 8.46 0 0 1 8 7a8.46 8.46 0 0 1 4.577 1.336c.205.132.48.108.652-.065zm-2.183 2.183c.226-.226.185-.605-.1-.75A6.473 6.473 0 0 0 8 9c-1.187 0-2.302.318-3.266.874-.285.165-.326.544-.1.75.214.214.56.218.78.043A5.468 5.468 0 0 1 8 10c1.025 0 1.986.28 2.806.767.22.175.566.17.78-.043zM9.06 12.56a1.5 1.5 0 1 0-2.12 0l1.06 1.06 1.06-1.06z"/></svg>
+                                    全店免費 Wi-Fi
+                                </h4>
+                                <p>提供高速穩定的無線網路及充足的插座，是您在外的第二個辦公桌。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <!-- Embedded concept visual placeholder (styled with css) -->
+                        <div style="width: 100%; height: 300px; border-radius: 12px; background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80') center/cover; box-shadow: var(--shadow-soft);"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Taiwan Milestones -->
+            <div class="section-wrapper" style="background: var(--sb-green-soft); padding: 60px 24px; border-radius: var(--border-radius-lg);">
+                <div class="section-header">
+                    <span class="section-tag">TAIWAN MILESTONES</span>
+                    <h2 class="section-title">台灣市場里程碑</h2>
+                    <p class="section-desc">深耕台灣市場多年，我們與無數咖啡愛好者一同寫下充滿香氣的精彩篇章。</p>
+                </div>
+
+                <div class="milestone-track">
+                    <!-- Milestone 600 -->
+                    <div class="milestone-card">
+                        <span class="milestone-date">2026 年 5 月 24 日</span>
+                        <span class="milestone-badge">邁向 600 店</span>
+                        <h4>願秀門市正式開幕</h4>
+                        <p>座落於全新地標的「願秀門市」盛大開幕，這不僅代表台灣星巴克邁入第 600 間門市的新紀元，更是我們將咖啡工藝深度融入社區生活的全新起點。整體建築設計融合光影與木質溫度，為咖啡愛好者帶來獨一無二的視覺饗宴。</p>
+                    </div>
+
+                    <!-- Milestone 500 -->
+                    <div class="milestone-card">
+                        <span class="milestone-date">2021 年 4 月 1 日</span>
+                        <span class="milestone-badge">突破 500 店</span>
+                        <h4>宜蘭頭城門市開幕</h4>
+                        <p>台灣星巴克第 500 間門市——宜蘭頭城門市正式亮相。建築外觀靈感源自遊艇，象徵乘風破浪的冒險精神。門市地理位置面海，讓顧客在品嚐香醇咖啡的同時，也能眺望優美的海岸線與龜山島美景。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Announcements -->
+            <div class="section-wrapper">
+                <div class="section-header">
+                    <span class="section-tag">LATEST NEWS</span>
+                    <h2 class="section-title">即時活動與公告</h2>
+                    <p class="section-desc">掌握星巴克第一手活動消息，與我們一同參與咖啡講座與門市重新開幕活動。</p>
+                </div>
+
+                <div class="announcements-grid">
+                    <!-- Announcement 1 -->
+                    <div class="announcement-card">
+                        <span class="announcement-tag highlight">HOT NEWS</span>
+                        <span class="announcement-date">2026/06/17</span>
+                        <h4>汐科門市 重新開幕盛大活動</h4>
+                        <p>慶祝汐科門市全新改裝、升級摩登典藏吧台！<b>今日 (6/17) 重新開幕</b>，凡於門市消費滿額即贈送限量「精美品牌隨行杯套」，並享有經典氮氣冷萃咖啡第二杯半價優惠。歡迎汐止與南港的夥伴回家，共享美好的咖啡時光。</p>
+                        <div class="btn btn-outline-green" style="font-size: 0.8rem; padding: 8px 16px;">查看詳情</div>
+                    </div>
+
+                    <!-- Announcement 2 -->
+                    <div class="announcement-card">
+                        <span class="announcement-tag">LECTURES</span>
+                        <span class="announcement-date">2026/06/13</span>
+                        <h4>信義區 典藏 DREAM PLAZA 台北</h4>
+                        <p>位於信義區核心地帶的全新旗艦級空間「DREAM PLAZA 台北」，六月份將舉辦多場深度的精品咖啡講座，帶領您領略頂級手沖與咖啡歷史風貌。</p>
+                        <div class="announcement-lectures">
+                            <div class="lecture-item">
+                                <span>精品手沖實作講座</span>
+                                <span class="lecture-date">06 / 13 (六)</span>
+                            </div>
+                            <div class="lecture-item">
+                                <span>典藏空間美學與導覽講座</span>
+                                <span class="lecture-date">06 / 28 (日)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             PAGE 2: ABOUT US VIEW (品牌故事)
+             ========================================== -->
+        <section id="about-view" class="view-section">
+            <div class="hero-banner">
+                <div class="hero-pattern"></div>
+                <div class="hero-content">
+                    <div class="hero-text-side">
+                        <span class="section-tag">HERITAGE & LEGACY</span>
+                        <h1 class="hero-title">始於 1971 年的<br><span>精品咖啡傳奇</span></h1>
+                        <p class="hero-subtitle">從西雅圖派克市場的單一豆商，演變成全球首屈一指的咖啡屋，每一杯星巴克背後，都蘊含著超過半世紀的堅持與文化底蘊。</p>
+                    </div>
+                    <div class="hero-image-side">
+                        <!-- Custom Stylized Legacy Coffee Bean Artwork -->
+                        <svg viewBox="0 0 500 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="250" cy="250" rx="140" ry="190" fill="#3b2314"/>
+                            <path d="M250 60c-20 40-50 100-30 190s50 150 30 190" stroke="#f1f8f6" stroke-width="8" fill="none" opacity="0.3"/>
+                            <circle cx="250" cy="250" r="210" fill="none" stroke="#cba258" stroke-width="4" stroke-dasharray="10, 15"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Origins -->
+            <div class="section-wrapper">
+                <div class="history-section">
+                    <div class="history-origin-cards">
+                        <!-- Card 1 -->
+                        <div class="origin-card">
+                            <div class="origin-year">1971</div>
+                            <div class="origin-desc">
+                                <h4>西雅圖派克市場創立</h4>
+                                <p>由傑里·鮑德溫 (Jerry Baldwin)、吉夫·席格 (Zev Siegl) 與高登·鮑克 (Gordon Bowker) 共同創立。最初僅是一家專門販售高品質咖啡豆、茶葉與香料的小店，而非咖啡館。</p>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="origin-card">
+                            <div class="origin-year">Name</div>
+                            <div class="origin-desc">
+                                <h4>《白鯨記》與 Starbo</h4>
+                                <p>名稱最早靈感來自雷尼爾山礦工村「Starbo」，之後創辦人聯想到赫爾曼·梅爾維爾名著《白鯨記》中，那位愛喝咖啡、冷靜沉著的經典大副「星巴克 (Starbuck)」。</p>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="origin-card">
+                            <div class="origin-year">1987</div>
+                            <div class="origin-desc">
+                                <h4>霍華·蕭茲買下與轉型</h4>
+                                <p>霍華·蕭茲 (Howard Schultz) 收購星巴克，並融合他在米蘭體驗到的義大利濃縮咖啡館熱情與人際交流精神，正式將星巴克轉型為「義式咖啡屋」連鎖品牌。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="history-text">
+                        <span class="section-tag">HISTORY ORIGIN</span>
+                        <h3>傳承自派克市場的文化深度</h3>
+                        <p>半個多世紀前，當第一家星巴克在西雅圖派克市場的鵝卵石街道上開幕時，我們的創辦人就立志將世界最頂級的咖啡風味帶給大眾。這份對品質近乎苛求的熱情，至今仍然是我們每一天、每一杯咖啡的核心骨幹。</p>
+                        <p>今天，無論是經典的「派克市場烘焙咖啡」，還是針對細緻產區所推出的臻選精品，我們都持續秉持著相同的原則：重視每一顆咖啡豆，重視每一位為其付出的農民，更重視遞給顧客時的每一份溫度。</p>
+                        <button class="btn btn-outline-green" style="margin-top: 15px;" id="btn-goto-sourcing" data-target="menu-view">深入了解道德採購</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logo Evolution Module -->
+            <div class="section-wrapper">
+                <div class="logo-evolution-wrapper">
+                    <div class="section-header">
+                        <span class="section-tag" style="color: var(--sb-gold);">BRAND TIMELINE</span>
+                        <h2 class="section-title" style="color: var(--sb-white);">商標演進歷史</h2>
+                        <p class="section-desc" style="color: var(--sb-green-light);">從經典雙尾美人魚木雕，演變至當代的極簡標誌，見證星巴克走向世界的每一步。</p>
+                    </div>
+
+                    <div class="logo-slider">
+                        <div class="logo-display-container">
+                            <!-- Stage 1 (1971-1987) -->
+                            <div class="logo-stage active" id="logo-stage-1">
+                                <div class="logo-graphic brown">
+                                    <!-- Stylized Brown Logo -->
+                                    <svg width="100" height="100" viewBox="0 0 100 100" fill="var(--sb-white)">
+                                        <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="4"/>
+                                        <path d="M50 20c-16.5 0-30 13.5-30 30s13.5 30 30 30 30-13.5 30-30-13.5-30-30-30zm0 8l4 8 8 1.5-6 6 1.5 8-7.5-4-7.5 4 1.5-8-6-6 8-1.5z"/>
+                                        <text x="50" y="70" font-size="6" text-anchor="middle" font-weight="700">1971-1987</text>
+                                    </svg>
+                                </div>
+                                <h4>棕色標誌 (1971 - 1987)</h4>
+                                <p>最原始的商標。源自 16 世紀斯堪地那維亞的雙尾美人魚（塞壬）木雕，當時環繞著「STARBUCKS TEA SPICES」字樣，色調為原始的咖啡棕色，美人魚坦胸露乳，具有古樸的航海風情。</p>
+                            </div>
+
+                            <!-- Stage 2 (1987-2011) -->
+                            <div class="logo-stage" id="logo-stage-2">
+                                <div class="logo-graphic green-old">
+                                    <!-- Stylized Old Green Logo -->
+                                    <svg width="100" height="100" viewBox="0 0 100 100" fill="var(--sb-white)">
+                                        <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="6"/>
+                                        <path d="M50 22c-15.5 0-28 12.5-28 28s12.5 28 28 28 28-12.5 28-28-12.5-28-28-28zm0 10l3 6 6 1-4.5 4 1 6-5.5-3-5.5 3 1-6-4.5-4 6-1z"/>
+                                        <text x="50" y="72" font-size="6" text-anchor="middle" font-weight="700" fill="var(--sb-white)">STARBUCKS COFFEE</text>
+                                    </svg>
+                                </div>
+                                <h4>經典綠色標誌 (1987 - 2011)</h4>
+                                <p>公司合併轉型後的商標。首度將美人魚標誌改為星巴克代表綠色，並將雙尾美人魚造型做了現代化的美化整理，環繞文字簡化為「STARBUCKS COFFEE」並加入兩顆綠星。</p>
+                            </div>
+
+                            <!-- Stage 3 (2011-Present) -->
+                            <div class="logo-stage" id="logo-stage-3">
+                                <div class="logo-graphic green-new">
+                                    <!-- Stylized Current Logo -->
+                                    <svg width="120" height="120" viewBox="0 0 100 100" fill="var(--sb-white)">
+                                        <circle cx="50" cy="50" r="48" fill="var(--sb-green)"/>
+                                        <circle cx="50" cy="50" r="42" fill="none" stroke="var(--sb-white)" stroke-width="2.5"/>
+                                        <!-- Siren face -->
+                                        <path d="M50 32l2 4 5 1-3.5 3.5 1 5-4.5-2.5-4.5 2.5 1-5-3.5-3.5 5-1z" fill="var(--sb-white)"/>
+                                        <path d="M44 48c1 0 2 1 2 2s-1 2-2 2-2-1-2-2 1-2 2-2zm12 0c1 0 2 1 2 2s-1 2-2 2-2-1-2-2 1-2 2-2z" fill="var(--sb-white)"/>
+                                        <path d="M47 57s1.5 1.5 3 1.5 3-1.5 3-1.5" stroke="var(--sb-white)" stroke-width="1.5" fill="none"/>
+                                        <!-- Tail wings waving -->
+                                        <path d="M26 62c2-4 6-5 9-3s4 5 2 9-6 5-9 3-4-5-2-9zm48 0c2-4 6-5 9-3s4 5 2 9-6 5-9 3-4-5-2-9z" fill="var(--sb-white)"/>
+                                    </svg>
+                                </div>
+                                <h4>無字極簡標誌 (2011 至今)</h4>
+                                <p>為了慶祝星巴克創立 40 週年，公司推出了現行的極簡商標。徹底取消外環的「STARBUCKS COFFEE」英文字樣與星星，只保留核心綠色美人魚，象徵品牌已超越單一咖啡範疇，邁向更多元化的全球生活品牌。</p>
+                            </div>
+                        </div>
+
+                        <!-- Navigation Tabs -->
+                        <div class="logo-nav-tabs">
+                            <button class="logo-tab-btn active" data-stage="1">1971 - 1987</button>
+                            <button class="logo-tab-btn" data-stage="2">1987 - 2011</button>
+                            <button class="logo-tab-btn" data-stage="3">2011 至今</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Partner Culture -->
+            <div class="section-wrapper">
+                <div class="partner-culture-grid">
+                    <div>
+                        <span class="section-tag">PARTNER CULTURE</span>
+                        <h3>我們視彼此為「夥伴」</h3>
+                        <p>在星巴克，我們不稱彼此為員工，而是稱呼為<b>「夥伴 (Partners)」</b>。這是因為我們深信，每一位在吧台後方調配咖啡的夥伴，都是傳遞品牌靈魂、與顧客建立溫暖連結的關鍵力量。</p>
+                        <p><b>黑圍裙與「咖啡大師 (Coffee Master)」：</b>當您走進門市，若看見身穿黑色圍裙的夥伴，代表其經過了嚴格的咖啡專業培訓。他們精通從咖啡種植、採購、杯測、烘焙到手沖調理的完整流程，是您探索咖啡世界的最佳嚮導。</p>
+                    </div>
+                    <div class="apron-visuals">
+                        <div class="apron-card">
+                            <div class="apron-graphic green"></div>
+                            <h4>綠色圍裙</h4>
+                            <p>代表溫暖、親切的星巴克核心大使，為您遞上每日的第一杯咖啡。</p>
+                        </div>
+                        <div class="apron-card">
+                            <div class="apron-graphic black"></div>
+                            <h4>咖啡大師 (黑圍裙)</h4>
+                            <p>代表通過咖啡種植、採購與高難度調理認證的星巴克專家。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             PAGE 3: MENU & CRAFT VIEW (產品與客製化)
+             ========================================== -->
+        <section id="menu-view" class="view-section">
+            <div class="hero-banner">
+                <div class="hero-pattern"></div>
+                <div class="hero-content">
+                    <div class="hero-text-side">
+                        <span class="section-tag">CRAFT & CLASSICS</span>
+                        <h1 class="hero-title">一杯咖啡裡的<br><span>極致調配藝術</span></h1>
+                        <p class="hero-subtitle">從經典濃縮咖啡到風味清爽的茶瓦納與星冰樂，每一杯都可依據您的喜好量身打造，滿足最挑剔的味蕾。</p>
+                    </div>
+                    <div class="hero-image-side">
+                        <!-- Custom Modern Floating Steam Latte SVG -->
+                        <svg viewBox="0 0 500 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                            <g transform="translate(100, 100)">
+                                <!-- Cup -->
+                                <path d="M40 80h220v140c0 30-20 50-50 50h-120c-30 0-50-20-50-50V80z" fill="#f1f8f6" stroke="#006241" stroke-width="8"/>
+                                <path d="M260 110h20c10 0 15 5 15 15v30c0 10-5 15-15 15h-20" fill="none" stroke="#006241" stroke-width="8"/>
+                                <!-- Coffee Art Wave -->
+                                <path d="M50 110c40-10 60 20 100 0s60-10 100 0v30H50v-30z" fill="#cba258"/>
+                                <ellipse cx="150" cy="80" rx="105" ry="8" fill="#1e3932"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Classics Menu -->
+            <div class="section-wrapper">
+                <div class="section-header">
+                    <span class="section-tag">CLASSIC MENU</span>
+                    <h2 class="section-title">經典飲品系列</h2>
+                    <p class="section-desc">我們精選全球優質產區咖啡豆，經過大師烘焙與精心沖煮，為您呈現多款招牌飲品。</p>
+                </div>
+
+                <!-- Category Filter Buttons -->
+                <div class="menu-controls">
+                    <button class="menu-filter-btn active" data-category="all">全部系列</button>
+                    <button class="menu-filter-btn" data-category="coffee">精品咖啡</button>
+                    <button class="menu-filter-btn" data-category="frappuccino">星冰樂</button>
+                    <button class="menu-filter-btn" data-category="teavana">茶瓦納 TEAVANA</button>
+                </div>
+
+                <!-- Drinks Grid -->
+                <div class="menu-grid" id="drinks-grid">
+                    <!-- Drink 1 -->
+                    <div class="menu-item-card" data-cat="coffee">
+                        <div class="menu-img-container">
+                            <svg class="drink-svg-visual" viewBox="0 0 100 120">
+                                <rect x="25" y="30" width="50" height="70" rx="10" fill="#4e3629"/>
+                                <ellipse cx="50" cy="30" rx="25" ry="5" fill="#cba258"/>
+                                <circle cx="50" cy="65" r="14" fill="#006241"/>
+                            </svg>
+                        </div>
+                        <div class="menu-info">
+                            <span class="menu-item-category">精品咖啡</span>
+                            <h4>每日精選咖啡 (本日咖啡)</h4>
+                            <p>選用每週精選的產區咖啡豆，每日新鮮沖煮，口感乾淨、香醇，完美展現各產區風味特色。</p>
+                            <div class="menu-actions">
+                                <span class="drink-price">NT$ 85 起</span>
+                                <button class="btn btn-outline-green btn-customize-drink" data-name="每日精選" data-base="coffee" style="font-size: 0.8rem; padding: 6px 12px;">客製化模擬</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Drink 2 -->
+                    <div class="menu-item-card" data-cat="coffee">
+                        <div class="menu-img-container">
+                            <svg class="drink-svg-visual" viewBox="0 0 100 120">
+                                <rect x="25" y="25" width="50" height="80" rx="8" fill="#1e3932"/>
+                                <ellipse cx="50" cy="25" rx="25" ry="4" fill="#3b2314"/>
+                                <circle cx="50" cy="65" r="14" fill="#cba258"/>
+                                <rect x="47" y="10" width="6" height="15" rx="2" fill="#d62246"/>
+                            </svg>
+                        </div>
+                        <div class="menu-info">
+                            <span class="menu-item-category">精品咖啡</span>
+                            <h4>冷萃咖啡 Cold Brew</h4>
+                            <p>歷經 20 小時低溫慢速萃取，口感無比滑順，帶有微甜的可可與柑橘般細緻風味，極具層次感。</p>
+                            <div class="menu-actions">
+                                <span class="drink-price">NT$ 120 起</span>
+                                <button class="btn btn-outline-green btn-customize-drink" data-name="冷萃咖啡" data-base="coldbrew" style="font-size: 0.8rem; padding: 6px 12px;">客製化模擬</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Drink 3 -->
+                    <div class="menu-item-card" data-cat="coffee">
+                        <div class="menu-img-container">
+                            <svg class="drink-svg-visual" viewBox="0 0 100 120">
+                                <rect x="25" y="30" width="50" height="70" rx="10" fill="#a8e6cf"/>
+                                <path d="M50 15c-15 0-25 15-25 15h50s-10-15-25-15z" fill="#ffaaa6"/>
+                                <circle cx="50" cy="65" r="14" fill="#006241"/>
+                            </svg>
+                        </div>
+                        <div class="menu-info">
+                            <span class="menu-item-category">精品咖啡</span>
+                            <h4>星沁爽 Refreshers</h4>
+                            <p>結合天然果汁與綠咖啡萃取物，口感酸甜清涼，低卡路里且帶有清爽微量咖啡因，是炎夏首選。</p>
+                            <div class="menu-actions">
+                                <span class="drink-price">NT$ 100 起</span>
+                                <button class="btn btn-outline-green btn-customize-drink" data-name="星沁爽" data-base="refreshers" style="font-size: 0.8rem; padding: 6px 12px;">客製化模擬</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Drink 4 -->
+                    <div class="menu-item-card" data-cat="frappuccino">
+                        <div class="menu-img-container">
+                            <svg class="drink-svg-visual" viewBox="0 0 100 120">
+                                <rect x="25" y="35" width="50" height="65" rx="8" fill="#d4a373"/>
+                                <path d="M25 35c0-15 10-30 25-30s25 15 25 30H25z" fill="#fefae0"/>
+                                <circle cx="50" cy="68" r="12" fill="#006241"/>
+                                <line x1="45" y1="5" x2="30" y2="40" stroke="#d62246" stroke-width="4" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="menu-info">
+                            <span class="menu-item-category">星冰樂</span>
+                            <h4>摩卡星冰樂 Frappuccino</h4>
+                            <p>融合香醇濃縮咖啡、優質摩卡醬與鮮奶，加上綿密的碎冰，頂部鋪上甜美鮮奶油，冰沙口感招牌首選。</p>
+                            <div class="menu-actions">
+                                <span class="drink-price">NT$ 145 起</span>
+                                <button class="btn btn-outline-green btn-customize-drink" data-name="摩卡星冰樂" data-base="frappuccino" style="font-size: 0.8rem; padding: 6px 12px;">客製化模擬</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Drink 5 -->
+                    <div class="menu-item-card" data-cat="teavana">
+                        <div class="menu-img-container">
+                            <svg class="drink-svg-visual" viewBox="0 0 100 120">
+                                <rect x="25" y="30" width="50" height="70" rx="10" fill="#a7c957"/>
+                                <ellipse cx="50" cy="30" rx="25" ry="5" fill="#f2e8cf"/>
+                                <circle cx="50" cy="65" r="14" fill="#386641"/>
+                            </svg>
+                        </div>
+                        <div class="menu-info">
+                            <span class="menu-item-category">茶瓦納 Teavana</span>
+                            <h4>經典醇濃抹茶那堤</h4>
+                            <p>使用無糖日本進口抹茶粉，融入滑順鮮奶中，層次分明，茶香優雅且帶有回甘口感。</p>
+                            <div class="menu-actions">
+                                <span class="drink-price">NT$ 135 起</span>
+                                <button class="btn btn-outline-green btn-customize-drink" data-name="抹茶那堤" data-base="matcha" style="font-size: 0.8rem; padding: 6px 12px;">客製化模擬</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Drink 6 -->
+                    <div class="menu-item-card" data-cat="teavana">
+                        <div class="menu-img-container">
+                            <svg class="drink-svg-visual" viewBox="0 0 100 120">
+                                <rect x="25" y="30" width="50" height="70" rx="10" fill="#bc4749"/>
+                                <ellipse cx="50" cy="30" rx="25" ry="5" fill="#f2e8cf"/>
+                                <circle cx="50" cy="65" r="14" fill="#006241"/>
+                            </svg>
+                        </div>
+                        <div class="menu-info">
+                            <span class="menu-item-category">茶瓦納 Teavana</span>
+                            <h4>福吉茶那堤 Hojicha</h4>
+                            <p>以日本深焙煎茶（焙茶）精心研磨，帶有濃郁溫暖的烘焙焦糖香氣，與溫牛奶呈現絕佳平衡。</p>
+                            <div class="menu-actions">
+                                <span class="drink-price">NT$ 120 起</span>
+                                <button class="btn btn-outline-green btn-customize-drink" data-name="福吉茶那堤" data-base="hojicha" style="font-size: 0.8rem; padding: 6px 12px;">客製化模擬</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Customizer Simulator -->
+            <div class="section-wrapper" id="customizer-section">
+                <div class="customizer-section-title">
+                    <span class="section-tag">INTERACTIVE SIMULATOR</span>
+                    <h2 class="section-title">客製化風味模擬器</h2>
+                    <p class="section-desc">動手調配專屬你的咖啡配方！從杯子容量、奶類選擇、冰塊甜度到卡布奇諾奶泡，實時預覽您的專屬代碼。</p>
+                </div>
+
+                <div class="customizer-container">
+                    <!-- Left Display Side -->
+                    <div class="simulator-preview">
+                        <div class="preview-glow"></div>
+                        <div class="decaf-glow-indicator" id="decaf-indicator">低咖啡因 DECAF OFF</div>
+
+                        <!-- Cup Live Render -->
+                        <div class="cup-wrapper">
+                            <div class="cup-container grande" id="render-cup">
+                                <div class="cup-liquid" id="render-liquid"></div>
+                                <div class="cup-foam-layer regular" id="render-foam"></div>
+                                <div class="ice-cubes-overlay" id="render-ice">
+                                    <div class="ice-cube"></div>
+                                    <div class="ice-cube"></div>
+                                    <div class="ice-cube"></div>
+                                    <div class="ice-cube"></div>
+                                    <div class="ice-cube"></div>
+                                </div>
+                                <div class="cup-siren-stamp">
+                                    <svg viewBox="0 0 100 100">
+                                        <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="6"/>
+                                        <path d="M50 20l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Live Receipt Code -->
+                        <div class="receipt-preview">
+                            <div class="receipt-header">客製化訂單代碼：</div>
+                            <div class="receipt-code" id="receipt-code">Gr Espresso Whole-Milk Ice-Regular Foam-Reg</div>
+                            <div class="receipt-summary" id="receipt-summary">特大杯咖啡 · 正常鮮奶 · 正常冰 · 正常奶泡</div>
+                        </div>
+                    </div>
+
+                    <!-- Right Control Side -->
+                    <div class="customizer-controls">
+                        <!-- Target Drink Selection -->
+                        <div class="control-group">
+                            <h5>選擇基底飲料</h5>
+                            <div class="btn-chip-group" id="btn-group-drink">
+                                <button class="btn-chip active" data-drink="Espresso" data-liquid="#4e3629">經典義式濃縮</button>
+                                <button class="btn-chip" data-drink="ColdBrew" data-liquid="#201510">冷萃系列</button>
+                                <button class="btn-chip" data-drink="Teavana" data-liquid="#a7c957">醇濃抹茶</button>
+                                <button class="btn-chip" data-drink="Refreshers" data-liquid="#ffaaa6">星沁爽</button>
+                            </div>
+                        </div>
+
+                        <!-- Sizes -->
+                        <div class="control-group">
+                            <h5>選擇容量規格 (Size)</h5>
+                            <div class="btn-chip-group" id="btn-group-size">
+                                <button class="btn-chip" data-size="short" data-desc="小杯 (Short, 8oz)">Short (8oz)</button>
+                                <button class="btn-chip" data-size="tall" data-desc="中杯 (Tall, 12oz)">Tall (12oz)</button>
+                                <button class="btn-chip active" data-size="grande" data-desc="大杯 (Grande, 16oz)">Grande (16oz)</button>
+                                <button class="btn-chip" data-size="venti" data-desc="特大杯 (Venti, 20oz)">Venti (20oz)</button>
+                            </div>
+                        </div>
+
+                        <!-- Decaf -->
+                        <div class="control-group">
+                            <h5>咖啡因調配</h5>
+                            <div class="btn-chip-group" id="btn-group-decaf">
+                                <button class="btn-chip active" data-decaf="false">一般咖啡因</button>
+                                <button class="btn-chip" data-decaf="true">低咖啡因 (Decaf)</button>
+                            </div>
+                        </div>
+
+                        <!-- Milk -->
+                        <div class="control-group">
+                            <h5>客製化奶類</h5>
+                            <div class="btn-chip-group" id="btn-group-milk">
+                                <button class="btn-chip active" data-milk="Whole" data-class="milk-whole">全脂鮮奶</button>
+                                <button class="btn-chip" data-milk="LowFat" data-class="milk-lowfat">低脂奶</button>
+                                <button class="btn-chip" data-milk="Soy" data-class="milk-soy">豆奶 (植物奶)</button>
+                                <button class="btn-chip" data-milk="Oat" data-class="milk-oat">燕麥奶 (微甜)</button>
+                            </div>
+                        </div>
+
+                        <!-- Ice -->
+                        <div class="control-group">
+                            <h5>冰量調整</h5>
+                            <div class="btn-chip-group" id="btn-group-ice">
+                                <button class="btn-chip" data-ice="Extra" data-cubes="7">多冰</button>
+                                <button class="btn-chip active" data-ice="Regular" data-cubes="5">正常冰</button>
+                                <button class="btn-chip" data-ice="Easy" data-cubes="3">少冰</button>
+                                <button class="btn-chip" data-ice="None" data-cubes="0">去冰</button>
+                            </div>
+                        </div>
+
+                        <!-- Foam -->
+                        <div class="control-group">
+                            <h5>卡布奇諾奶泡厚薄 (Foam)</h5>
+                            <div class="btn-chip-group" id="btn-group-foam">
+                                <button class="btn-chip" data-foam="Dry" data-class="dry">Dry (厚密奶泡)</button>
+                                <button class="btn-chip active" data-foam="Regular" data-class="regular">Regular (正常)</button>
+                                <button class="btn-chip" data-foam="Wet" data-class="wet">Wet (滑順薄奶泡)</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Merch and Ethical Sourcing -->
+            <div class="section-wrapper">
+                <div class="craft-cards-grid">
+                    <!-- City Mugs & Co-branding -->
+                    <div class="craft-card">
+                        <span class="section-tag">COLLECTION</span>
+                        <h4>城市杯與聯名系列</h4>
+                        <p>自 1994 年首度推出以來，「城市馬克杯 (City Mugs)」已於全球數十個國家發售上千種款式，成為旅人拜訪異國的最佳紀念。同時，台灣星巴克也積極與各界跨界合作：</p>
+                        <ul>
+                            <li><b>星宇航空 (STARLUX Airlines) 聯名系列：</b>融合航空金屬科技感與星巴克綠色調，打造尊榮風格的隨行杯及航旅週邊。</li>
+                            <li><b>Harry Potter 聯名商品：</b>以魔法學校四大學院為設計靈感，結合奇幻圖騰的限量精美周邊，引爆收藏熱潮。</li>
+                        </ul>
+                    </div>
+
+                    <!-- Ethical Sourcing -->
+                    <div class="craft-card">
+                        <span class="section-tag">ETHICAL SOURCING</span>
+                        <h4>道德採購與農民權益</h4>
+                        <p>我們堅持每一杯優質咖啡都應以負責任的方式種植與採購。透過與保護國際基金會 (Conservation International) 合作，我們制定了業界首創的道德標準：</p>
+                        <ul>
+                            <li><b>咖啡和種植者公平規範 (C.A.F.E. Practices)：</b>確保契作咖啡農擁有安全的勞動環境與公平透明的報酬。</li>
+                            <li><b>支持產區社區：</b>提撥部分利潤資助農民及其家庭的教育、醫療，並協助引進抵禦氣候變遷的永續種植技術。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             PAGE 4: TAIWAN STARBUCKS VIEW (台灣星巴克)
+             ========================================== -->
+        <section id="taiwan-view" class="view-section">
+            <div class="hero-banner">
+                <div class="hero-pattern"></div>
+                <div class="hero-content">
+                    <div class="hero-text-side">
+                        <span class="section-tag">LOCAL TAIWAN</span>
+                        <h1 class="hero-title">遍佈全台的<br><span>咖啡建築美學</span></h1>
+                        <p class="hero-subtitle">結合統一集團的在地深耕實力，我們在台灣多個角落打造融合歷史文化、海洋地貌與鐵路情懷的特色門市。</p>
+                    </div>
+                    <div class="hero-image-side">
+                        <!-- Custom Modern Building SVG Shape -->
+                        <svg viewBox="0 0 500 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="100" y="150" width="300" height="200" rx="15" fill="#f1f8f6" stroke="#006241" stroke-width="8"/>
+                            <path d="M120 150v200m80-200v200m80-200v200m80-200v200" stroke="#006241" stroke-width="4" opacity="0.3"/>
+                            <!-- Reserve Star Ribbon Symbol -->
+                            <rect x="220" y="220" width="60" height="60" rx="30" fill="#cba258"/>
+                            <path d="M250 230l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#1e3932"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Market Facts -->
+            <div class="section-wrapper">
+                <div class="taiwan-market-overview">
+                    <div class="taiwan-intro-text">
+                        <span class="section-tag">LOCAL INFRASTRUCTURE</span>
+                        <h3>深耕在地：悠旅生活事業與優先市場</h3>
+                        <p>台灣星巴克是由統一集團旗下的<b>「悠旅生活事業股份有限公司」</b>獨資經營。自 1998 年引進台灣以來，憑藉強大的物流配送、品質控管與連鎖通路管理實力，成功讓綠色美人魚標誌走入台灣民眾的日常生活。</p>
+                        <p>在星巴克全球版圖中，<b>台灣更被視為亞太區的「優先市場 (Priority Market)」</b>。無論在服務精緻度、特色門市密度，甚至是每百萬人口擁有的星巴克門市比例上，台灣皆名列前茅，其門市密度甚至高於日本市場。</p>
+                    </div>
+                    <div class="market-stats">
+                        <div class="stat-item">
+                            <div class="stat-num" id="stat-stores">600+</div>
+                            <div class="stat-label">全台營運門市</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num" id="stat-density">亞太#1</div>
+                            <div class="stat-label">每百萬人擁有點</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Store Directory Finder -->
+            <div class="section-wrapper">
+                <div class="section-header">
+                    <span class="section-tag">STORE LOCATOR</span>
+                    <h2 class="section-title">特色門市導覽</h2>
+                    <p class="section-desc">我們將咖啡香氣與在地建築美學完美融合。點擊地圖上的據點，或切換分類來探索台灣代表性的特色門市。</p>
+                </div>
+
+                <div class="store-finder-container">
+                    <!-- Map Interactive Visual -->
+                    <div class="map-visual-panel">
+                        <!-- Taiwan Silhouette and Map Marker Hotspots -->
+                        <svg class="taiwan-map-svg" viewBox="0 0 320 440" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Basic Taiwan Island Outline -->
+                            <path class="map-bg-path" d="M160 30c10 20 20 40 40 70s25 50 20 70-10 40-15 60-15 40-30 80c-10 27-20 47-35 68s-20 30-25 35c-5-5-10-15-8-25s15-30 20-50 10-40 12-60 2-40-3-55-15-35-15-63c0-15 5-35 15-55s10-25 15-40c2-10 4-20 6-35z"/>
+                            
+                            <!-- Hotspot 1: Hsinchu Xinfeng (Historical) -->
+                            <g class="map-hotspot active" data-store="xinfeng" id="hotspot-xinfeng">
+                                <circle class="hotspot-pulse" cx="150" cy="110" r="14"/>
+                                <circle class="hotspot-dot" cx="150" cy="110" r="6"/>
+                                <text class="map-label" x="162" y="114">新竹新豐門市</text>
+                            </g>
+
+                            <!-- Hotspot 2: Matsu (Matsu Store) -->
+                            <g class="map-hotspot" data-store="matsu" id="hotspot-matsu">
+                                <circle class="hotspot-pulse" cx="70" cy="80" r="14"/>
+                                <circle class="hotspot-dot" cx="70" cy="80" r="6"/>
+                                <text class="map-label" x="25" y="95">馬祖門市</text>
+                            </g>
+
+                            <!-- Hotspot 3: Yilan Toucheng (Ship-shaped / Reserve / DT) -->
+                            <g class="map-hotspot" data-store="toucheng" id="hotspot-toucheng">
+                                <circle class="hotspot-pulse" cx="185" cy="95" r="14"/>
+                                <circle class="hotspot-dot" cx="185" cy="95" r="6"/>
+                                <text class="map-label" x="195" y="90">宜蘭頭城門市</text>
+                            </g>
+
+                            <!-- Hotspot 4: Penghu Sheraton (Islands Historic) -->
+                            <g class="map-hotspot" data-store="penghu" id="hotspot-penghu">
+                                <circle class="hotspot-pulse" cx="95" cy="200" r="14"/>
+                                <circle class="hotspot-dot" cx="95" cy="200" r="6"/>
+                                <text class="map-label" x="40" y="215">澎湖喜來登門市</text>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <!-- Store Details Side -->
+                    <div class="store-details-panel">
+                        <!-- Category Switch Tabs -->
+                        <div class="store-tabs">
+                            <button class="store-tab-btn active" data-type="all">全部門市</button>
+                            <button class="store-tab-btn" data-type="historic">歷史建築</button>
+                            <button class="store-tab-btn" data-type="reserve">摩登典藏</button>
+                            <button class="store-tab-btn" data-type="dt">得來速 DT</button>
+                        </div>
+
+                        <!-- Render Details Card -->
+                        <div class="store-card-info" id="store-detail-card">
+                            <span class="store-card-tag" id="store-detail-tag">歷史建築門市 / 鐵道情懷</span>
+                            <h4 id="store-detail-name">新竹新豐門市</h4>
+                            <div class="store-card-meta">
+                                <span id="store-detail-address">地址：新竹縣新豐鄉新興路183號 (台鐵新豐舊站)</span>
+                                <span id="store-detail-phone">電話：03-5571781</span>
+                            </div>
+                            <p class="store-card-desc" id="store-detail-desc">全台首間改建自台鐵舊站址的星巴克門市。整體外觀完整保留了舊火車站的復古站體風貌，當火車緩緩駛過，坐在窗邊的顧客一邊品嚐著咖啡，一邊聽著規律的鐵軌聲，能感受到獨特的時間流逝與浪漫情懷。</p>
+                            <div class="store-card-gallery">
+                                <div class="gallery-thumbnail">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="var(--sb-green)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                                </div>
+                                <div class="gallery-thumbnail">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="var(--sb-gold)"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             PAGE 5: DIGITAL & REWARDS VIEW (星禮程與數位生態)
+             ========================================== -->
+        <section id="digital-view" class="view-section">
+            <!-- Rewards Hero Card -->
+            <div class="section-wrapper">
+                <div class="rewards-hero-card">
+                    <div class="rewards-hero-text">
+                        <span class="section-tag" style="color: var(--sb-gold);">STARBUCKS REWARDS</span>
+                        <h3>專屬於您的星禮程</h3>
+                        <p>加入星禮程，透過行動 APP 或隨行卡消費即可累積星星，兌換香醇飲品、精美糕點與金星禮獨家回饋商品。我們還提供星星轉贈服務，讓您與親友分享溫暖的咖啡心意。</p>
+                        <button class="btn btn-secondary">立即加入會員</button>
+                    </div>
+                    <div class="rewards-star-graphic">
+                        <div class="star-container">
+                            <svg class="star-svg" viewBox="0 0 24 24">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Calculator & Ecosystem -->
+            <div class="section-wrapper">
+                <div class="rewards-layout">
+                    <!-- Star Calculator Panel -->
+                    <div class="calculator-panel">
+                        <h4 class="calculator-title">金星禮計算機</h4>
+                        <p style="font-size: 0.9rem; color: var(--sb-charcoal-muted); margin-bottom: 24px;">輸入您預估的月消費金額（每 NT$ 35 可累積 1 顆星），即時試算您能獲得的星星總數、會員等級與可解鎖的專屬回饋！</p>
+                        
+                        <!-- Input Control Slider -->
+                        <div class="calc-input-group">
+                            <div class="calc-label">
+                                <span>預計月消費額</span>
+                                <span class="calc-val">NT$ <span id="calc-spend-txt">3,500</span></span>
+                            </div>
+                            <input type="range" class="calc-slider" id="calc-spend-slider" min="0" max="10000" step="350" value="3500">
+                        </div>
+
+                        <!-- Star Display and Tier Progress -->
+                        <div class="calc-results">
+                            <div class="calc-label" style="margin-bottom: 5px;">預估月累積星星</div>
+                            <div class="stars-earned-num" id="calc-stars-txt">100 <span>★</span></div>
+                            
+                            <div class="rewards-progress-wrapper">
+                                <div class="rewards-progress-bar">
+                                    <div class="rewards-progress-fill" id="calc-progress-fill"></div>
+                                </div>
+                                <div class="tier-indicator-labels" style="margin-top: 8px;">
+                                    <span>新星 Welcome (0)</span>
+                                    <span>綠星 Green (66)</span>
+                                    <span>金星 Gold (168)</span>
+                                </div>
+                            </div>
+
+                            <div class="tier-active-desc" id="calc-tier-status">
+                                <strong>當前等級：綠星級會員 (Green Level)</strong><br>
+                                <span>解鎖回饋：享有新品搶先嚐鮮、生日好禮（免費中杯飲品一杯）以及專屬買一送一優惠券！</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Digital Ecosystem (Fourth Space) -->
+                    <div class="digital-features">
+                        <span class="section-tag">FOURTH PLACE</span>
+                        <h3 style="font-size: 2rem;">開創「第四生活空間」</h3>
+                        <p style="color: var(--sb-charcoal-muted); margin-bottom: 10px;">透過數位科技的融合，我們將第三空間延伸至雲端。不論身處何地，只要開啟星巴克數位生態系，美好的咖啡體驗就在指尖隨行。</p>
+
+                        <!-- Feature 1 -->
+                        <div class="feature-box">
+                            <h4>
+                                <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M11 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h6zM5 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H5z"/><path d="M8 14a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg>
+                                行動預點 Mobile Order & Pay
+                            </h4>
+                            <p>出門前透過 APP 線上點餐與結帳，到店直接在專屬櫃檯取餐，省去現場排隊等待的時間，流暢高效。</p>
+                        </div>
+
+                        <!-- Feature 2 -->
+                        <div class="feature-box">
+                            <h4>
+                                <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8 4a.905.905 0 0 0-.9.995l.35 3.507a.552.552 0 0 0 1.1 0l.35-3.507A.905.905 0 0 0 8 4zm.002 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>
+                                訂閱服務與外送平台
+                            </h4>
+                            <p>推出辦公室咖啡常客專屬的「咖啡訂閱制」，並深度整合各大外送服務，讓職人手沖精品咖啡隨時直送您的辦公桌。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sustainable circular cup -->
+            <div class="section-wrapper">
+                <div class="sustainability-banner">
+                    <div class="sustain-graphic-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M2 6c.06 2.73 1.82 5.06 4.41 5.76L4 20h12l-2.41-8.24c2.59-.7 4.35-3.03 4.41-5.76H2zm8 10H8v-2h2v2zm0-4H8V8h2v4zm4 4h-2v-2h2v2zm0-4h-2V8h2v4z"/>
+                        </svg>
+                    </div>
+                    <div class="sustain-text">
+                        <span class="section-tag" style="color: var(--sb-green);">SUSTAINABILITY IN ACTION</span>
+                        <h3>綠色永續：星巴克循環杯服務</h3>
+                        <p>我們深信環保不應僅是口號。台灣星巴克積極推廣「星巴克循環杯服務」，顧客可透過 APP 免費租借高規食品級環保循環杯，於指定門市歸還，並透過專業高溫殺菌流程清洗。每次借用更可為您與地球減少一次性紙杯的消耗，一同朝向減塑綠色目標邁進。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Crises Logging & Rumors accordions -->
+            <div class="section-wrapper">
+                <div class="transparency-section">
+                    <div class="transparency-tabs">
+                        <button class="transparency-tab-btn active" data-tab="crises">企業誠信與事件透明記錄</button>
+                        <button class="transparency-tab-btn" data-tab="rumors">網路謠言澄清說明</button>
+                    </div>
+
+                    <!-- Crises Accordion Content -->
+                    <div class="transparency-content active" id="transparency-crises">
+                        <p style="font-size: 0.95rem; color: var(--sb-charcoal-muted); margin-bottom: 24px;">我們以開放、誠實的態度面對曾經發生的爭議。這些歷史事件促使我們不斷調整作業標準，並對夥伴實施更具包容性與安全性的專業教育訓練。</p>
+                        
+                        <div class="accordion-group">
+                            <!-- Incident 1 -->
+                            <div class="accordion-item">
+                                <div class="accordion-header">
+                                    <span>美國費城門市種族歧視爭議 (2018) <span class="crisis-badge">美國總部</span></span>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-body">
+                                    <div class="accordion-content-inner">
+                                        <p><strong>事件背景：</strong>2018 年 4 月，兩名非裔美國男子在費城一間星巴克門市等待朋友，因未消費而提出使用洗手間的要求，遭店經理拒絕並報警逮捕，引發全美對種族歧視的強烈抗議。</p>
+                                        <p><strong>危機應對：</strong>時任星巴克執行長凱文·強森 (Kevin Johnson) 親自前往費城向當事人當面道歉。隨後，星巴克於 2018 年 5 月 29 日下午<strong>關閉全美 8,000 多家門市半天</strong>，對約 17.5 萬名夥伴進行全體反偏見與包容性教育訓練。</p>
+                                        <p><strong>改革措施：</strong>明確修改門市政策，宣布無論是否消費，任何人均可進入門市使用座位空間與洗手間，重申「第三空間」對所有人的包容性與友善特質。</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Incident 2 -->
+                            <div class="accordion-item">
+                                <div class="accordion-header">
+                                    <span>台灣清潔劑咖啡誤飲事件 (2021) <span class="crisis-badge">台灣市場</span></span>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-body">
+                                    <div class="accordion-content-inner">
+                                        <p><strong>事件背景：</strong>2021 年底，台灣某門市夥伴於進行店內機器例行清潔時，因疏忽將殘留食品級清洗液的咖啡壺盛裝飲品提供給顧客，導致顧客飲用後感到喉嚨不適送醫。</p>
+                                        <p><strong>危機應對：</strong>悠旅生活事業第一時間成立專案小組，由主管親自陪同顧客就醫，承諾承擔醫療與後續精神補償費用，並對社會大眾致歉。</p>
+                                        <p><strong>改革措施：</strong>全面加強全台門市工作人員的清洗SOP考核。嚴格規定清潔作業必須在非營業區域或設有「清潔中」警示牌之區域進行，咖啡機及承接壺必須張貼醒目的防誤標籤，且須經雙人複檢確認後方可重新上架。</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Incident 3 -->
+                            <div class="accordion-item">
+                                <div class="accordion-header">
+                                    <span>南韓「坦克日」杯子行銷争议 (2023) <span class="crisis-badge">南韓市場</span></span>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-body">
+                                    <div class="accordion-content-inner">
+                                        <p><strong>事件背景：</strong>2023 年南韓星巴克於特定節日行銷宣傳中，使用了包含坦克車圖案的杯款設計，因與南韓歷史上部分軍事衝突創傷記憶產生聯想，引發南韓社群網路及消費者團體的指責。</p>
+                                        <p><strong>危機應對：</strong>南韓星巴克隨即下架所有爭議行銷素材，並發表官方道歉聲明，重申品牌支持和平與非暴力的核心立場。</p>
+                                        <p><strong>改革措施：</strong>設立更為嚴格的在地跨部門行銷審查機制，要求所有涉及歷史、政治或軍事符號的文創設計，必須經過外部民俗與歷史學者組成的諮詢委員會評估，避免再次傷害地方文化情感。</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rumors Accordion Content -->
+                    <div class="transparency-content" id="transparency-rumors">
+                        <p style="font-size: 0.95rem; color: var(--sb-charcoal-muted); margin-bottom: 24px;">保護消費者知的權利。我們針對網路上流傳的常客謠言提供真實數據與澄清說明，杜絕不實指控流傳。</p>
+                        
+                        <div class="accordion-group">
+                            <!-- Rumor 1 -->
+                            <div class="accordion-item">
+                                <div class="accordion-header">
+                                    <span>謠言：星巴克使用的可可豆與咖啡豆有基因改造 (GMO) 疑慮？</span>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-body">
+                                    <div class="accordion-content-inner">
+                                        <p><strong>事實真相：</strong>星巴克所採購的所有核心咖啡豆（阿拉比卡豆）以及調配巧克力飲品所用的可可豆，均為 100% 非基因改造產品。</p>
+                                        <p>我們與各原產國農民合作，嚴格遵循「C.A.F.E. Practices」的永續農法規範，咖啡樹種皆為傳統育種培育而成，符合世界食品安全標準。台灣門市所採購之所有原物料，均通過衛福部食藥署的進口查驗，敬請安心飲用。</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Rumor 2 -->
+                            <div class="accordion-item">
+                                <div class="accordion-header">
+                                    <span>謠言：隨行卡內的儲值金沒有保證期，會被企業無條件收回？</span>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-body">
+                                    <div class="accordion-content-inner">
+                                        <p><strong>事實真相：</strong>完全不實。台灣星巴克（悠旅生活事業）發行之隨行卡儲值金，均依政府法規提供信託保證，款項專款專用。</p>
+                                        <p>消費者所儲值之金額為「永久有效」，不會因卡片過期、未使用而遭扣除或收回。若卡片毀損，消費者亦可向客服申請卡片掛失，將內部的餘額全數移轉至新登記的卡片或星禮程帳戶中，消費者權益受到完整法律保障。</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h4>STARBUCKS® TAIWAN</h4>
+                <p>悠旅生活事業股份有限公司獨立經營。將每一粒咖啡豆的風味發揮盡致，提供最優質的「第三生活空間」。</p>
+                <div style="font-size: 0.8rem; color: var(--sb-green-light);">
+                    客服專線：0800-000-482<br>
+                    服務時間：週一至週五 09:00 - 18:00
+                </div>
+            </div>
+            <div class="footer-links">
+                <h5>經典指南</h5>
+                <ul>
+                    <li><a href="#menu" class="footer-anchor-link" data-view="menu-view" data-scroll="customizer-section">客製化模擬器</a></li>
+                    <li><a href="#rewards" class="footer-anchor-link" data-view="digital-view" data-scroll="calc-stars-txt">金星禮計算機</a></li>
+                    <li><a href="#about" class="footer-anchor-link" data-view="about-view" data-scroll="logo-stage-1">品牌商標演進</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h5>社群與數位</h5>
+                <ul>
+                    <li><a href="#rewards" class="footer-anchor-link" data-view="digital-view">星禮程會員方案</a></li>
+                    <li><a href="#home" class="footer-anchor-link" data-view="home-view">即時最新消息</a></li>
+                    <li><a href="#taiwan" class="footer-anchor-link" data-view="taiwan-view">全台特色門市</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Starbucks Corporation. Starbucks Taiwan (悠旅生活事業) All Rights Reserved.</p>
+            <div style="display: flex; gap: 20px;">
+                <a href="#rewards" class="footer-anchor-link" data-view="digital-view" data-scroll="transparency-crises">企業誠信條款</a>
+                <a href="#rewards" class="footer-anchor-link" data-view="digital-view" data-scroll="transparency-rumors">網路謠言澄清</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Application Script -->
+    <script src="app.js"></script>
+</body>
+</html>
